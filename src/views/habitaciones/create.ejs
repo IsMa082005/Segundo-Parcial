@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Agregar Habitación</title>
+</head>
+<body>
+    <div class="header">
+        <h1>Agregar Nueva Habitación</h1>
+    </div>
+    
+    <div class="main-container">
+        <form action="/habitaciones" method="POST">
+            <div class="form-group">
+                <label for="tipodehabitacion">Tipo de habitación:</label>
+                <input type="text" id="tipodehabitacion" name="tipodehabitacion" required>
+            </div>
+            <div class="actions">
+                <button type="submit">Guardar Habitación</button>
+                <a href="/habitaciones">Cancelar</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
